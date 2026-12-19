@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Teacher | Navikar Tuition Centre</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<style>
+  /* ===== Teacher Photo Specific Styles ===== */
+  .teacher-photo-wrap {
+    position: relative;
+    width: 230px;
+    height: 230px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .teacher-photo-wrap::before {
+    content: '';
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    background: conic-gradient(var(--red), #4a0000, var(--red), #4a0000, var(--red));
+    animation: rotateRing 6s linear infinite;
+    z-index: 0;
+  }
+  @keyframes rotateRing {
+    to { transform: rotate(360deg); }
+  }
+  .teacher-photo {
+    position: relative;
+    z-index: 1;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    border: 4px solid #000;
+    box-shadow: 0 0 45px rgba(230,0,0,0.55);
+    background: radial-gradient(circle at 30% 30%, #e60000, #4a0000 70%, #000);
+  }
+  .teacher-fallback {
+    position: relative;
+    z-index: 1;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 4px solid #000;
+    background: radial-gradient(circle at 30% 30%, #e60000, #4a0000 70%, #000);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 5rem;
+    color: #fff;
+    box-shadow: 0 0 45px rgba(230,0,0,0.55);
+  }
+  .teacher-info h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.1rem;
+    letter-spacing: 1px;
+  }
+  .teacher-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 20px;
+  }
+  .t-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(230,0,0,0.12);
+    border: 1px solid rgba(230,0,0,0.35);
+    color: #ff6666;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+  }
+  .t-badge i { color: var(--red); }
+  .teacher-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+  }
+  @media (max-width: 560px) {
+    .teacher-photo-wrap { width: 190px; height: 190px; }
+    .teacher-photo, .teacher-fallback { width: 180px; height: 180px; }
+    .teacher-fallback { font-size: 4rem; }
+    .teacher-info h3 { font-size: 1.8rem; }
+    .teacher-actions .btn { flex: 1; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">
+    <img src="https://www.jotform.com/uploads/dgexparts/262871045208052/6725459784227734636/5921d613-a54f-4854-b485-fc518daf907d.jpeg" alt="Logo">
+    <div class="brand-text">
+      <div class="brand-main">NAVIKAR TUITION</div>
+      <div class="brand-sub">CREATION OF PRATIMA JAISWAL</div>
+    </div>
+  </a>
+  <nav class="desktop-nav">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="teacher.html" class="active">Teacher</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+    <a href="admission.html" class="cta">Admission</a>
+  </nav>
+  <a href="tel:+919836194124" class="icon-btn"><i class="fa-solid fa-phone"></i></a>
+</header>
+
+<section style="padding-top:90px;">
+  <div class="sec-head">
+    <span class="eyebrow">Meet Your Mentor</span>
+    <h2>YOUR TEACHER</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="teacher-wrap">
+    <!-- PHOTO -->
+    <div class="teacher-photo-wrap">
+      <img src="mam.jpeg" alt="Pratima Jaiswal" class="teacher-photo"
+           onerror="this.style.display='none';document.getElementById('teacherFallback').style.display='flex';">
+      <div class="teacher-fallback" id="teacherFallback">PJ</div>
+    </div>
+
+    <!-- INFO -->
+    <div class="teacher-info">
+      <h3>Pratima Jaiswal</h3>
+      <div class="teacher-role">Founder & Head Commerce Teacher — Navikar Tuition Centre</div>
+
+      <div class="teacher-badges">
+        <span class="t-badge"><i class="fa-solid fa-briefcase"></i> 15+ Years Experience</span>
+        <span class="t-badge"><i class="fa-solid fa-graduation-cap"></i> Commerce Expert</span>
+        <span class="t-badge"><i class="fa-solid fa-calendar-check"></i> Since 2010</span>
+      </div>
+
+      <p>Pratima Jaiswal ji ke paas <b>15+ saal ka commerce teaching experience</b> hai. Unka teaching style simple, concept-based aur exam-oriented hai — jisse students ko mushkil topics bhi aasani se samajh aate hain.</p>
+
+      <p><b>Specialities:</b> Accountancy, Business Studies, Economics, Statistics, B.Com Honours & General ke college-level subjects, regular test series aur personal doubt-clearing sessions.</p>
+
+      <div class="teacher-actions">
+        <a href="admission.html" class="btn btn-red">
+          <i class="fa-solid fa-pen-to-square"></i> Book a Seat
+        </a>
+        <a href="https://wa.me/919836194124?text=Hello%20Pratima%20Ma'am%2C%20mujhe%20tuition%20ki%20jankari%20chahiye."
+           target="_blank" class="btn btn-outline">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp Ma'am
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-main">NAVIKAR TUITION CENTRE</div>
+  <div class="brand-sub">CREATION OF PRATIMA JAISWAL</div>
+  <p class="f-desc">Quality commerce education for Class 11, 12 and B.Com students. Established 2010, Kolkata.</p>
+  <div class="socials">
+    <a href="https://www.instagram.com/pratima.jaiswal.7758?cnvx=MXZ2NDdmc3FwYTFoaQ==" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://www.facebook.com/share/19pSbVsJYn/?mibextid=wwXIfr" target="_blank" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="https://youtube.com/@navikartutions?si=5F1EiuOk6-KnDySo" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+  </div>
+  <p class="copy">© 2026 Navikar Tuition Centre. All Rights Reserved.</p>
+</footer>
+
+<!-- FLOATING (Desktop) -->
+<div class="floating">
+  <button class="float-btn ai-f" onclick="toggleChat()"><i class="fa-solid fa-robot"></i></button>
+  <a href="https://wa.me/919836194124?text=Hello%20Navikar%20Tuition%2C%20mujhe%20admission%20ki%20jankari%20chahiye." target="_blank" class="float-btn whatsapp-f"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="tel:+919836194124" class="float-btn call-f"><i class="fa-solid fa-phone"></i></a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<nav class="bottom-nav">
+  <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+  <a href="courses.html"><i class="fa-solid fa-book-open"></i>Courses</a>
+  <a href="teacher.html" class="active"><i class="fa-solid fa-user-tie"></i>Teacher</a>
+  <a href="reviews.html"><i class="fa-solid fa-star"></i>Reviews</a>
+  <a href="admission.html"><i class="fa-solid fa-pen-to-square"></i>Admission</a>
+</nav>
+
+<!-- AI CHAT -->
+<div id="chatBox">
+  <div class="chat-header">
+    <span><i class="fa-solid fa-robot"></i> Navikar AI</span>
+    <button onclick="toggleChat()"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg bot">Namaste! 🙏 Teacher ke baare mein kuch poochna ho toh bataiye.</div>
+  </div>
+  <div class="chat-input">
+    <input type="text" id="chatInput" placeholder="Sawal likhein..." onkeypress="if(event.key==='Enter') sendMsg()">
+    <button onclick="sendMsg()"><i class="fa-solid fa-paper-plane"></i></button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
